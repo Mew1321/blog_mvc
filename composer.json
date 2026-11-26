@@ -1,0 +1,8 @@
+{
+    "name": "student/blog_mvc",
+    "description": "Lab 16: simple MVC blog in PHP",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    }
+}
